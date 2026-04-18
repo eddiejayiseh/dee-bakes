@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bakery-pink: #FFF5F7;
+  --color-bakery-accent: #D23669;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
