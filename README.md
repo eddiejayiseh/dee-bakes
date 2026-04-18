@@ -1,5 +1,29 @@
-# Vue 3 + Vite
+# Dee Bakes - Vue.js E-Commerce MVP with AI Support 🥐
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+This is a responsive, mobile-first Single-Page Application (SPA) built for a boutique home bakery. It features a modern front-end UI and integrates an OpenAI-powered Chat Assistant to handle customer inquiries, bulk pricing, and allergen information.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Tech Stack
+* **Framework:** Vue 3 (Composition API)
+* **Styling:** Tailwind CSS
+* **Build Tool:** Vite
+* **AI Integration:** OpenAI SDK (gpt-4o-mini)
+
+## How to Run This Project Locally
+
+Because this project uses the OpenAI API, you will need your own API key to run the Chat Assistant locally.
+
+**1. Clone the repository:**
+`git clone https://github.com/YOUR-USERNAME/dee-bakes.git`
+
+**2. Install dependencies:**
+`npm install`
+
+**3. Set up your Environment Variables:**
+* Create a new file in the root directory and name it `.env`
+* Add your OpenAI API key to the file like this:
+  `VITE_OPENAI_API_KEY=sk-your-api-key-goes-here`
+
+**4. Run the development server:**
+`npm run dev`
+
+*(Note: The `.env` file is included in the `.gitignore` for security purposes and will not be pushed to version control).*
