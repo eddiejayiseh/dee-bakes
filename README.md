@@ -25,5 +25,3 @@ Because this project uses the OpenAI API, you will need your own API key to run 
 
 **4. Run the development server:**
 `npm run dev`
-
-*(Note: The `.env` file is included in the `.gitignore` for security purposes and will not be pushed to version control).*
