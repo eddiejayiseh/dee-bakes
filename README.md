@@ -25,3 +25,4 @@ Because this project uses the OpenAI API, you will need your own API key to run 
 
 **4. Run the development server:**
 `npm run dev`
+<img width="1500" height="1000" alt="bulk order" src="https://github.com/user-attachments/assets/544d29ee-9bd3-43bc-b062-2db2115ee9a0" />
